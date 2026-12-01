@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#166342">
+  <title>Leida — подтверждение аккаунта</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="art" aria-hidden="true">
+      <div class="ring ring-one"></div><div class="ring ring-two"></div>
+      <div class="book"><div class="worm"><i></i><i></i><i></i><i></i></div></div>
+    </section>
+    <section class="card">
+      <div class="brand">LEIDA</div>
+      <div id="loading" class="state"><span class="spinner"></span><h1 id="loading-title">Проверяем ссылку…</h1><p id="loading-message">Это займёт несколько секунд.</p></div>
+
+      <form id="recovery" class="state hidden" novalidate>
+        <div class="badge">Восстановление доступа</div>
+        <h1>Создайте новый пароль</h1>
+        <p>Введите новый пароль дважды. Он должен содержать не менее 8 символов.</p>
+        <label>Новый пароль<div class="input-wrap"><input id="password" type="password" autocomplete="new-password" minlength="8" required><button type="button" class="eye" data-target="password" aria-label="Показать пароль">◉</button></div></label>
+        <label>Повторите пароль<div class="input-wrap"><input id="confirmation" type="password" autocomplete="new-password" minlength="8" required><button type="button" class="eye" data-target="confirmation" aria-label="Показать пароль">◉</button></div></label>
+        <div id="form-error" class="error" role="alert"></div>
+        <button id="save-password" type="submit" class="primary">Сохранить пароль</button>
+      </form>
+
+      <div id="success" class="state hidden">
+        <div class="success-mark">✓</div><h1 id="success-title">Готово</h1>
+        <p id="success-message">Электронная почта подтверждена. Теперь можно войти в Leida.</p>
+        <button type="button" class="primary open-app">Перейти в Leida</button>
+        <p class="hint">Если приложение не открылось, вы можете закрыть эту страницу и войти позже с любого устройства.</p>
+      </div>
+
+      <div id="failure" class="state hidden">
+        <div class="error-mark">×</div><h1>Ссылка не сработала</h1>
+        <p id="failure-message">Возможно, она устарела или уже была использована. Запросите новое письмо в приложении.</p>
+        <button type="button" class="secondary open-app">Открыть Leida</button>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
